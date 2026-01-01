@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Clean-Scripts/EasyGo-Expense-Tracker/refs/heads/main/logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Easy Go | Terms & Conditions</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .terms-section { 
+            scroll-margin-top: 100px;
+            transition: all 0.3s ease;
+        }
+        .terms-section:hover {
+            background-color: #f9fafb;
+            border-left-color: #10b981;
+        }
+        .table-of-contents li {
+            position: relative;
+            padding-left: 1rem;
+            margin-bottom: 0.75rem;
+        }
+        .table-of-contents li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 40;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        .back-to-top.visible {
+            opacity: 1;
+        }
+        .warning-box {
+            border-left: 4px solid #f59e0b;
+            background-color: #fffbeb;
+        }
+        .important-box {
+            border-left: 4px solid #dc2626;
+            background-color: #fef2f2;
+        }
+    </style>
+</head>
+<body class="antialiased bg-gray-50">
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top bg-green-500 text-white p-3 rounded-full shadow-lg hover:bg-green-600 transition-colors">
+        ↑
+    </button>
+
+    <header class="relative mb-8">
+        <div class="h-40 overflow-hidden">
+            <img src="https://raw.githubusercontent.com/Clean-Scripts/EasyGo-Expense-Tracker/refs/heads/main/Banner.png" 
+                 class="w-full h-full object-cover" alt="Easy Go Banner">
+        </div>
+        <div class="absolute -bottom-6 left-0 right-0 flex justify-center">
+            <img src="https://raw.githubusercontent.com/Clean-Scripts/EasyGo-Expense-Tracker/refs/heads/main/logo.png" 
+                 class="h-20 w-20 rounded-full border-4 border-white shadow-xl bg-white p-1">
+        </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto px-4 pt-10 pb-20">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">Terms & Conditions</h1>
+            <p class="text-gray-600 text-lg">Last Updated: January 1, 2024</p>
+            <div class="mt-4 flex justify-center space-x-4">
+                <span class="bg-red-100 text-red-800 px-4 py-1 rounded-full text-sm font-medium">Legal Document</span>
+                <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Binding Agreement</span>
+                <span class="bg-purple-100 text-purple-800 px-4 py-1 rounded-full text-sm font-medium">Please Read Carefully</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <!-- Table of Contents -->
+            <div class="lg:col-span-1">
+                <div class="sticky top-24 bg-white rounded-2xl shadow-md p-6">
+                    <h3 class="font-bold text-lg mb-4 text-gray-800">📋 Quick Navigation</h3>
+                    <ul class="table-of-contents space-y-3">
+                        <li><a href="#acceptance" class="text-gray-700 hover:text-green-600 transition-colors">Acceptance of Terms</a></li>
+                        <li><a href="#services" class="text-gray-700 hover:text-green-600 transition-colors">Our Services</a></li>
+                        <li><a href="#account" class="text-gray-700 hover:text-green-600 transition-colors">User Accounts</a></li>
+                        <li><a href="#ordering" class="text-gray-700 hover:text-green-600 transition-colors">Ordering Process</a></li>
+                        <li><a href="#pricing" class="text-gray-700 hover:text-green-600 transition-colors">Pricing & Payment</a></li>
+                        <li><a href="#delivery" class="text-gray-700 hover:text-green-600 transition-colors">Delivery & Pickup</a></li>
+                        <li><a href="#cancellations" class="text-gray-700 hover:text-green-600 transition-colors">Cancellations & Refunds</a></li>
+                        <li><a href="#liability" class="text-gray-700 hover:text-green-600 transition-colors">Liability Limitations</a></li>
+                        <li><a href="#conduct" class="text-gray-700 hover:text-green-600 transition-colors">User Conduct</a></li>
+                        <li><a href="#intellectual" class="text-gray-700 hover:text-green-600 transition-colors">Intellectual Property</a></li>
+                        <li><a href="#termination" class="text-gray-700 hover:text-green-600 transition-colors">Termination</a></li>
+                        <li><a href="#changes" class="text-gray-700 hover:text-green-600 transition-colors">Changes to Terms</a></li>
+                        <li><a href="#governing" class="text-gray-700 hover:text-green-600 transition-colors">Governing Law</a></li>
+                        <li><a href="#contact" class="text-gray-700 hover:text-green-600 transition-colors">Contact Information</a></li>
+                    </ul>
+                    
+                    <div class="mt-8 pt-6 border-t">
+                        <div class="warning-box rounded-lg p-4 mb-4">
+                            <p class="text-sm text-amber-700">
+                                <strong>⚠️ Important:</strong> By using our services, you agree to these terms.
+                            </p>
+                        </div>
+                        <a href="https://clean-scripts.github.io/Easygo-Payment/" 
+                           class="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium py-3 px-4 rounded-xl flex items-center justify-center transition-colors">
+                            ← Back to Payment
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="lg:col-span-3">
+                <div class="bg-white rounded-3xl shadow-lg p-8">
+                    <!-- Acceptance of Terms -->
+                    <section id="acceptance" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">1</span>
+                            Acceptance of Terms
+                        </h2>
+                        <div class="space-y-4 text-gray-700">
+                            <p>Welcome to Easy Go ("Company", "we", "our", "us")! These Terms and Conditions ("Terms") govern your access to and use of our website <span class="font-medium">(https://clean-scripts.github.io/Easygo-Payment/)</span> and our food delivery services (collectively, the "Services").</p>
+                            
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">IMPORTANT NOTICE:</p>
+                                <p>By accessing or using our Services, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree to these Terms, please do not use our Services.</p>
+                            </div>
+                            
+                            <p>These Terms constitute a legally binding agreement between you ("Customer", "you", "your") and Easy Go. You represent that you are at least 18 years of age and have the legal capacity to enter into this agreement.</p>
+                            
+                            <div class="bg-gray-50 rounded-xl p-4 mt-4">
+                                <h4 class="font-bold text-gray-800 mb-2">📋 Additional Agreements:</h4>
+                                <p>By using our Services, you also agree to our <a href="privacy.html" class="text-green-600 hover:text-green-800 font-medium">Privacy Policy</a>. Please review it carefully as it describes how we collect, use, and protect your personal information.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Our Services -->
+                    <section id="services" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">2</span>
+                            Our Services
+                        </h2>
+                        <div class="space-y-4 text-gray-700">
+                            <p>Easy Go provides food delivery and takeaway services through our online platform. We partner with local restaurants and kitchens to offer a variety of food options for delivery or pickup.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-green-800 font-bold text-lg mb-2">🛵 Food Delivery</div>
+                                    <p class="text-gray-700">We deliver food from our partnered kitchens to your specified address within our service areas.</p>
+                                    <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                        <li>• Minimum order: ₹150</li>
+                                        <li>• Delivery radius: 5 km</li>
+                                        <li>• Delivery time: 30-45 minutes</li>
+                                    </ul>
+                                </div>
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-blue-800 font-bold text-lg mb-2">🏪 Takeaway/Pickup</div>
+                                    <p class="text-gray-700">You can place orders for pickup from our kitchen location at Prime Square, Omaxe City 1, Indore.</p>
+                                    <ul class="text-sm text-gray-600 mt-2 space-y-1">
+                                        <li>• No minimum order</li>
+                                        <li>• Pickup timing: 6:00 PM - 10:00 PM</li>
+                                        <li>• OTP verification required</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="warning-box rounded-xl p-4 mt-4">
+                                <p class="font-medium text-amber-800">Service Limitations:</p>
+                                <p class="text-sm mt-1">We reserve the right to modify, suspend, or discontinue any part of our Services at any time without prior notice. We are not responsible for any unavailability of Services due to circumstances beyond our control.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- User Accounts -->
+                    <section id="account" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">3</span>
+                            User Accounts
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>To place orders through our Services, you may need to provide certain information. You agree to provide accurate, current, and complete information during the ordering process.</p>
+                            
+                            <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                                <h4 class="font-bold text-blue-800 mb-3">Account Security Responsibilities:</h4>
+                                <ul class="list-disc pl-6 space-y-2 text-blue-700">
+                                    <li>You are responsible for maintaining the confidentiality of your account information</li>
+                                    <li>You must notify us immediately of any unauthorized use of your account</li>
+                                    <li>Never share your OTP with anyone</li>
+                                    <li>You are responsible for all activities that occur under your account</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                                <div class="bg-red-50 p-4 rounded-lg">
+                                    <div class="font-bold text-red-800 mb-2">❌ Prohibited Activities:</div>
+                                    <ul class="text-sm text-red-700 space-y-1">
+                                        <li>• Creating multiple accounts</li>
+                                        <li>• Using false information</li>
+                                        <li>• Impersonating others</li>
+                                        <li>• Account sharing for fraudulent purposes</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-green-50 p-4 rounded-lg">
+                                    <div class="font-bold text-green-800 mb-2">✅ Account Best Practices:</div>
+                                    <ul class="text-sm text-green-700 space-y-1">
+                                        <li>• Use a valid phone number</li>
+                                        <li>• Keep contact information updated</li>
+                                        <li>• Use strong passwords if applicable</li>
+                                        <li>• Log out after each session</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <p>We reserve the right to suspend or terminate accounts that violate these Terms or engage in fraudulent activities.</p>
+                        </div>
+                    </section>
+
+                    <!-- Ordering Process -->
+                    <section id="ordering" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">4</span>
+                            Ordering Process
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>The ordering process consists of several steps that you must complete to place an order:</p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 text-green-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">1</div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Selection</h4>
+                                        <p class="text-sm text-gray-600">Choose items from our menu, specify quantities, and select pack sizes.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 text-green-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">2</div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Delivery Details</h4>
+                                        <p class="text-sm text-gray-600">Provide accurate delivery address or select takeaway option with pickup details.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 text-green-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">3</div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Payment</h4>
+                                        <p class="text-sm text-gray-600">Complete payment through our secure payment gateway (Razorpay).</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <div class="bg-green-100 text-green-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">4</div>
+                                    <div class="ml-4">
+                                        <h4 class="font-bold text-gray-800">Confirmation</h4>
+                                        <p class="text-sm text-gray-600">Receive order confirmation and OTP for delivery verification.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">ORDER CONFIRMATION:</p>
+                                <p>Your order is only confirmed once you receive a confirmation message with an OTP. Until then, we reserve the right to cancel orders due to inventory limitations or other operational reasons.</p>
+                            </div>
+                            
+                            <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4">
+                                <p class="font-medium text-yellow-800">📝 <strong>Accuracy Responsibility:</strong> You are solely responsible for ensuring the accuracy of your order details, including delivery address, contact information, and item selections. We are not liable for errors caused by inaccurate information provided by you.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Pricing & Payment -->
+                    <section id="pricing" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">5</span>
+                            Pricing & Payment
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>All prices displayed on our website are in Indian Rupees (₹) and include applicable taxes unless otherwise stated.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                                <div class="border rounded-xl p-4">
+                                    <div class="font-bold text-gray-800 mb-2">Item Prices</div>
+                                    <p class="text-sm text-gray-600">Menu prices are subject to change without prior notice. The price at checkout is final.</p>
+                                </div>
+                                <div class="border rounded-xl p-4">
+                                    <div class="font-bold text-gray-800 mb-2">Delivery Charges</div>
+                                    <p class="text-sm text-gray-600">Delivery fees are calculated based on distance and are displayed before checkout.</p>
+                                </div>
+                                <div class="border rounded-xl p-4">
+                                    <div class="font-bold text-gray-800 mb-2">Taxes</div>
+                                    <p class="text-sm text-gray-600">All applicable taxes (GST) are calculated and displayed in the payment breakdown.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                                <h4 class="font-bold text-blue-800 mb-3">💳 Payment Methods:</h4>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                    <div class="text-center">
+                                        <div class="text-2xl">💳</div>
+                                        <div class="text-sm font-medium">Credit/Debit Cards</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl">📱</div>
+                                        <div class="text-sm font-medium">UPI</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl">🏦</div>
+                                        <div class="text-sm font-medium">Net Banking</div>
+                                    </div>
+                                    <div class="text-center">
+                                        <div class="text-2xl">💰</div>
+                                        <div class="text-sm font-medium">Wallets</div>
+                                    </div>
+                                </div>
+                                <p class="text-sm text-blue-700 mt-3">All payments are processed securely through Razorpay. We do not store your payment card details.</p>
+                            </div>
+                            
+                            <div class="warning-box rounded-xl p-4">
+                                <p class="font-bold text-amber-800">PAYMENT AUTHORIZATION:</p>
+                                <p class="text-sm mt-1">By providing payment information, you authorize us to charge the full order amount. If your payment method is declined, we may cancel your order. Repeated payment failures may result in account suspension.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Delivery & Pickup -->
+                    <section id="delivery" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">6</span>
+                            Delivery & Pickup
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <div class="bg-green-50 border border-green-200 rounded-xl p-5">
+                                <h4 class="font-bold text-green-800 mb-3">🚚 Delivery Terms:</h4>
+                                <ul class="list-disc pl-6 space-y-2 text-green-700">
+                                    <li>Delivery times are estimates, not guarantees</li>
+                                    <li>We deliver within a 5 km radius from our kitchen</li>
+                                    <li>Delivery personnel will call you before arrival</li>
+                                    <li>OTP verification is mandatory for handover</li>
+                                    <li>Contactless delivery options available upon request</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-purple-50 border border-purple-200 rounded-xl p-5">
+                                <h4 class="font-bold text-purple-800 mb-3">🏪 Pickup Terms:</h4>
+                                <ul class="list-disc pl-6 space-y-2 text-purple-700">
+                                    <li>Pickup available from 6:00 PM to 10:00 PM daily</li>
+                                    <li>Orders must be picked up within 30 minutes of readiness notification</li>
+                                    <li>Valid ID and OTP required for pickup</li>
+                                    <li>Unclaimed orders after 1 hour may be disposed of</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">FAILED DELIVERIES:</p>
+                                <p>If delivery cannot be completed due to incorrect address, recipient unavailability, or refusal to accept order, we reserve the right to charge a failed delivery fee (50% of order value) and will not provide a refund for the food items.</p>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <h4 class="font-bold text-gray-800">Delivery Restrictions:</h4>
+                                <p>We reserve the right to refuse delivery to:</p>
+                                <ul class="list-disc pl-6 space-y-2 text-gray-600">
+                                    <li>Areas with safety concerns</li>
+                                    <li>Locations outside our service area</li>
+                                    <li>Addresses that are incomplete or incorrect</li>
+                                    <li>Commercial establishments during restricted hours</li>
+                                    <li>During extreme weather conditions</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Cancellations & Refunds -->
+                    <section id="cancellations" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">7</span>
+                            Cancellations & Refunds
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-green-800 font-bold text-lg mb-2">🔄 Cancellation Policy</div>
+                                    <ul class="space-y-2 text-sm">
+                                        <li class="flex items-start">
+                                            <span class="text-green-600 mr-2">•</span>
+                                            <span>Cancellations within 5 minutes of order placement: <strong class="text-green-700">Full refund</strong></span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="text-yellow-600 mr-2">•</span>
+                                            <span>After food preparation begins: <strong class="text-yellow-700">50% refund</strong></span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="text-red-600 mr-2">•</span>
+                                            <span>Once out for delivery: <strong class="text-red-700">No cancellation</strong></span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-blue-800 font-bold text-lg mb-2">💰 Refund Policy</div>
+                                    <ul class="space-y-2 text-sm">
+                                        <li class="flex items-start">
+                                            <span class="text-blue-600 mr-2">•</span>
+                                            <span>Refunds processed within 5-7 business days</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="text-blue-600 mr-2">•</span>
+                                            <span>Refunds issued to original payment method</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="text-blue-600 mr-2">•</span>
+                                            <span>Delivery charges non-refundable after dispatch</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="warning-box rounded-xl p-4">
+                                <h4 class="font-bold text-amber-800 mb-2">QUALITY COMPLAINTS:</h4>
+                                <p>For quality-related issues, you must contact us within 30 minutes of delivery/pickup. Provide clear photos of the issue. We may offer:</p>
+                                <ul class="list-disc pl-6 mt-2 text-amber-700">
+                                    <li>Partial refund for minor issues</li>
+                                    <li>Full refund or replacement for significant issues</li>
+                                    <li>Credit for future orders</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-gray-50 rounded-xl p-4">
+                                <h4 class="font-bold text-gray-800 mb-2">Non-Refundable Situations:</h4>
+                                <p class="text-sm text-gray-600">Refunds will not be provided for: change of mind after delivery, incorrect order placed by customer, failure to provide correct address, refusal to accept delivery without valid reason, or if the customer fails to be available at the delivery location.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Liability Limitations -->
+                    <section id="liability" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">8</span>
+                            Liability Limitations
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">DISCLAIMER OF WARRANTIES:</p>
+                                <p>OUR SERVICES ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMISSIBLE PURSUANT TO APPLICABLE LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED.</p>
+                            </div>
+                            
+                            <div class="space-y-4">
+                                <h4 class="font-bold text-gray-800">Limitation of Liability:</h4>
+                                <p>To the maximum extent permitted by law, Easy Go shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from:</p>
+                                <ul class="list-disc pl-6 space-y-2 text-gray-600">
+                                    <li>Your access to or use of or inability to access or use the Services</li>
+                                    <li>Any conduct or content of any third party on the Services</li>
+                                    <li>Any content obtained from the Services</li>
+                                    <li>Unauthorized access, use, or alteration of your transmissions or content</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4">
+                                <p class="font-medium text-yellow-800">🛡️ <strong>Maximum Liability:</strong> In no event shall Easy Go's total liability to you for all claims exceed the greater of one hundred rupees (₹100) or the amount you have paid us in the last six (6) months.</p>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <h4 class="font-bold text-gray-800">Third-Party Services:</h4>
+                                <p>We use third-party services (like Razorpay for payments) and are not responsible for their performance, errors, or issues. Your use of such services is governed by their respective terms and conditions.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- User Conduct -->
+                    <section id="conduct" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">9</span>
+                            User Conduct
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>You agree not to use our Services to:</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="bg-red-50 p-4 rounded-lg">
+                                    <div class="font-bold text-red-800 mb-2">Prohibited Activities</div>
+                                    <ul class="text-sm text-red-700 space-y-2">
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Place fraudulent orders</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Harass delivery personnel</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Use abusive language</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Attempt to hack or disrupt services</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="bg-red-50 p-4 rounded-lg">
+                                    <div class="font-bold text-red-800 mb-2">Prohibited Content</div>
+                                    <ul class="text-sm text-red-700 space-y-2">
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>False information in profiles</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Malicious code or viruses</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Spam or unsolicited messages</span>
+                                        </li>
+                                        <li class="flex items-start">
+                                            <span class="mr-2">❌</span>
+                                            <span>Content that violates laws</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4">
+                                <h4 class="font-bold text-blue-800 mb-2">Consequences of Violation:</h4>
+                                <p>Violation of these conduct rules may result in:</p>
+                                <ul class="list-disc pl-6 mt-2 text-blue-700">
+                                    <li>Immediate termination of your account</li>
+                                    <li>Cancellation of pending orders without refund</li>
+                                    <li>Legal action for damages</li>
+                                    <li>Reporting to law enforcement authorities</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Intellectual Property -->
+                    <section id="intellectual" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">10</span>
+                            Intellectual Property
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>The Services and their original content, features, and functionality are and will remain the exclusive property of Easy Go and its licensors.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                                <div class="border rounded-xl p-4 text-center">
+                                    <div class="text-3xl mb-2">📱</div>
+                                    <div class="font-bold text-gray-800">Website & App</div>
+                                    <p class="text-sm text-gray-600 mt-2">All software, designs, and code are proprietary</p>
+                                </div>
+                                <div class="border rounded-xl p-4 text-center">
+                                    <div class="text-3xl mb-2">🎨</div>
+                                    <div class="font-bold text-gray-800">Brand Assets</div>
+                                    <p class="text-sm text-gray-600 mt-2">Logos, trademarks, and visual identity are protected</p>
+                                </div>
+                                <div class="border rounded-xl p-4 text-center">
+                                    <div class="text-3xl mb-2">📝</div>
+                                    <div class="font-bold text-gray-800">Content</div>
+                                    <p class="text-sm text-gray-600 mt-2">Menu descriptions, images, and text are copyrighted</p>
+                                </div>
+                            </div>
+                            
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">LICENSE GRANT:</p>
+                                <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use our Services for personal, non-commercial purposes. You may not reproduce, distribute, modify, create derivative works of, publicly display, or commercially exploit any portion of the Services without our express written permission.</p>
+                            </div>
+                            
+                            <div class="bg-gray-50 rounded-xl p-4">
+                                <h4 class="font-bold text-gray-800 mb-2">User Content:</h4>
+                                <p>By submitting feedback, reviews, or other content, you grant us a worldwide, perpetual, irrevocable, royalty-free license to use, reproduce, modify, and distribute such content for any purpose.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Termination -->
+                    <section id="termination" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">11</span>
+                            Termination
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-red-800 font-bold text-lg mb-2">By Easy Go</div>
+                                    <p>We may terminate or suspend your access to Services immediately, without prior notice or liability, for any reason, including:</p>
+                                    <ul class="list-disc pl-6 mt-2 text-sm text-red-700">
+                                        <li>Breach of these Terms</li>
+                                        <li>Suspected fraudulent activity</li>
+                                        <li>Legal requirements</li>
+                                        <li>Security concerns</li>
+                                    </ul>
+                                </div>
+                                <div class="border rounded-xl p-5">
+                                    <div class="text-blue-800 font-bold text-lg mb-2">By You</div>
+                                    <p>You may stop using our Services at any time. To delete your account information, please contact us at <span class="font-medium">support@easygo.com</span>.</p>
+                                    <div class="mt-3 text-sm text-blue-700">
+                                        <p><strong>Note:</strong> Some information may be retained as required by law or for legitimate business purposes.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-4">
+                                <h4 class="font-bold text-yellow-800 mb-2">Effect of Termination:</h4>
+                                <ul class="list-disc pl-6 text-yellow-700">
+                                    <li>All rights granted to you under these Terms will immediately terminate</li>
+                                    <li>You must cease all use of the Services</li>
+                                    <li>We may delete or disable your account and related information</li>
+                                    <li>Provisions that by their nature should survive termination shall survive</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <h4 class="font-bold text-gray-800">Survival:</h4>
+                                <p>The following sections shall survive termination: Intellectual Property, Liability Limitations, Governing Law, and any other provisions that by their nature are intended to survive.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Changes to Terms -->
+                    <section id="changes" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">12</span>
+                            Changes to Terms
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>We reserve the right, at our sole discretion, to modify or replace these Terms at any time. If a revision is material, we will provide at least 30 days' notice prior to any new terms taking effect.</p>
+                            
+                            <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                                <h4 class="font-bold text-blue-800 mb-3">What Constitutes Material Changes:</h4>
+                                <ul class="list-disc pl-6 space-y-2 text-blue-700">
+                                    <li>Changes to pricing or payment terms</li>
+                                    <li>Changes to cancellation or refund policies</li>
+                                    <li>Changes that reduce your rights</li>
+                                    <li>Changes that increase our liability limitations</li>
+                                    <li>Changes to dispute resolution procedures</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="important-box rounded-xl p-4">
+                                <p class="font-bold text-red-700">CONTINUED USE:</p>
+                                <p>By continuing to access or use our Services after any revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, you are no longer authorized to use the Services.</p>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <h4 class="font-bold text-gray-800">How We Notify You:</h4>
+                                <ul class="list-disc pl-6 text-gray-600">
+                                    <li>We will post the updated Terms on this page</li>
+                                    <li>We may send email notifications for material changes</li>
+                                    <li>We may display notifications within the Services</li>
+                                    <li>The "Last Updated" date at the top will indicate the latest version</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Governing Law -->
+                    <section id="governing" class="terms-section mb-12 pb-8 border-b">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">13</span>
+                            Governing Law
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>These Terms shall be governed and construed in accordance with the laws of India, without regard to its conflict of law provisions.</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="border rounded-xl p-5">
+                                    <div class="font-bold text-gray-800 mb-2">Jurisdiction</div>
+                                    <p>Any disputes arising under these Terms shall be subject to the exclusive jurisdiction of the courts located in Indore, Madhya Pradesh, India.</p>
+                                </div>
+                                <div class="border rounded-xl p-5">
+                                    <div class="font-bold text-gray-800 mb-2">Venue</div>
+                                    <p>You agree that any legal proceedings shall be conducted in Indore, and you consent to personal jurisdiction in such courts.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-green-50 border border-green-200 rounded-xl p-4">
+                                <h4 class="font-bold text-green-800 mb-2">Dispute Resolution Process:</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-start">
+                                        <div class="bg-green-100 text-green-800 font-bold rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">1</div>
+                                        <div class="ml-3">
+                                            <div class="font-medium text-gray-800">Informal Negotiation</div>
+                                            <p class="text-sm text-gray-600">Parties shall attempt to resolve disputes through good faith negotiation for 30 days.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <div class="bg-green-100 text-green-800 font-bold rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">2</div>
+                                        <div class="ml-3">
+                                            <div class="font-medium text-gray-800">Mediation</div>
+                                            <p class="text-sm text-gray-600">If negotiation fails, parties may opt for mediation with a neutral third party.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <div class="bg-green-100 text-green-800 font-bold rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-1">3</div>
+                                        <div class="ml-3">
+                                            <div class="font-medium text-gray-800">Legal Action</div>
+                                            <p class="text-sm text-gray-600">As a last resort, parties may pursue formal legal proceedings.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Contact Information -->
+                    <section id="contact" class="terms-section">
+                        <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">
+                            <span class="bg-green-100 text-green-800 p-2 rounded-lg mr-3">14</span>
+                            Contact Information
+                        </h2>
+                        <div class="space-y-6 text-gray-700">
+                            <p>If you have any questions about these Terms, please contact us:</p>
+                            
+                            <div class="bg-gray-50 rounded-xl p-6">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-3">For General Inquiries:</h4>
+                                        <p class="text-green-600 font-medium">support@easygo.com</p>
+                                        <p class="text-sm text-gray-600 mt-1">Response time: 24-48 hours</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-3">For Legal Matters:</h4>
+                                        <p class="text-green-600 font-medium">legal@easygo.com</p>
+                                        <p class="text-sm text-gray-600 mt-1">For official legal communications</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-3">Phone Support:</h4>
+                                        <p class="text-green-600 font-medium">+91 76518 37322</p>
+                                        <p class="text-sm text-gray-600 mt-1">10:00 AM - 8:00 PM IST, Monday-Saturday</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-gray-800 mb-3">Registered Address:</h4>
+                                        <p class="text-gray-700">Prime Square, Omaxe City 1<br>Indore, Madhya Pradesh 452001<br>India</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="border-t pt-6 mt-6">
+                                <h4 class="font-bold text-gray-800 mb-3">Service Hours:</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div class="bg-white border rounded-xl p-4">
+                                        <div class="font-medium text-gray-800">Order Placement</div>
+                                        <p class="text-sm text-gray-600">24/7 through our website</p>
+                                    </div>
+                                    <div class="bg-white border rounded-xl p-4">
+                                        <div class="font-medium text-gray-800">Delivery/Pickup</div>
+                                        <p class="text-sm text-gray-600">5:00 PM - 10:00 PM daily</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-8 p-4 bg-green-50 border border-green-200 rounded-xl">
+                                <p class="text-center font-medium text-green-800">Thank you for taking the time to read our Terms & Conditions. We value your trust and are committed to providing excellent service.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="https://raw.githubusercontent.com/Clean-Scripts/EasyGo-Expense-Tracker/refs/heads/main/logo.png" 
+                             class="h-12 w-12 rounded-full bg-white p-1 mr-3">
+                        <div>
+                            <h2 class="text-xl font-bold">Easy Go</h2>
+                            <p class="text-gray-400 text-sm">Freshness & Speed Delivered</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="text-gray-400 text-sm mb-2">
+                        © 2024 Easy Go + All Rights Reserved
+                    </p>
+                    <p class="text-gray-500 text-xs">
+                        Serving daily from 5:00 PM to 10:00 PM
+                    </p>
+                    <div class="mt-4">
+                        <a href="https://clean-scripts.github.io/Easygo-Payment/" class="text-gray-400 hover:text-white text-sm mr-4">Payment</a>
+                        <a href="privacy.html" class="text-gray-400 hover:text-white text-sm mr-4">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-white text-sm">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    // Smooth scrolling for table of contents links
+    document.querySelectorAll('.table-of-contents a').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Back to top button
+    const backToTop = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+            backToTop.classList.add('visible');
+        } else {
+            backToTop.classList.remove('visible');
+        }
+    });
+
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+    // Highlight current section in table of contents
+    const sections = document.querySelectorAll('.terms-section');
+    const navLinks = document.querySelectorAll('.table-of-contents a');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            
+            if (scrollY >= (sectionTop - 100)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('text-green-600', 'font-medium');
+            if (link.getAttribute('href') === `#${current}`) {
+                link.classList.add('text-green-600', 'font-medium');
+            }
+        });
+    });
+
+    // Print functionality
+    document.addEventListener('keydown', (e) => {
+        if (e.ctrlKey && e.key === 'p') {
+            e.preventDefault();
+            alert('You can print these Terms & Conditions using Ctrl+P or by right-clicking and selecting "Print".');
+        }
+    });
+
+    // Agreement checkbox simulation
+    document.addEventListener('DOMContentLoaded', () => {
+        const warningBox = document.querySelector('.warning-box');
+        if (warningBox) {
+            warningBox.addEventListener('click', () => {
+                alert('By using Easy Go services, you acknowledge that you have read and agree to these Terms & Conditions.');
+            });
+        }
+    });
+</script>
+    
+</body>
+</html>
